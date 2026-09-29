@@ -4,21 +4,11 @@
 
 <br/>
 
-<a href="https://arguslabs.in">
-  <img src="https://img.shields.io/badge/arguslabs.in-0D1117?style=for-the-badge&logo=googlechrome&logoColor=F5A524&labelColor=0D1117" alt="arguslabs.in" />
-</a>&nbsp;
-<a href="https://trykami.app">
-  <img src="https://img.shields.io/badge/trykami.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6&labelColor=0D1117" alt="trykami.app" />
-</a>&nbsp;
-<a href="https://x.com/VaraadDurgaay">
-  <img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=E5E7EB&labelColor=0D1117" alt="X" />
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/varaddurge/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" />
-</a>&nbsp;
-<a href="mailto:nameerror91@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=0D1117" alt="Email" />
-</a>
+<a href="https://arguslabs.in"><img src="https://img.shields.io/badge/arguslabs.in-0D1117?style=for-the-badge&logo=googlechrome&logoColor=F5A524&labelColor=0D1117" alt="arguslabs.in" /></a>
+<a href="https://trykami.app"><img src="https://img.shields.io/badge/trykami.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6&labelColor=0D1117" alt="trykami.app" /></a>
+<a href="https://x.com/VaraadDurgaay"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=E5E7EB&labelColor=0D1117" alt="X" /></a>
+<a href="https://www.linkedin.com/in/varaddurge/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" /></a>
+<a href="mailto:nameerror91@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=0D1117" alt="Email" /></a>
 
 </div>
 
