@@ -2,7 +2,7 @@
 
 Founder of [ARGUS](https://arguslabs.in). I build reliability tooling for AI agents: catching the failures that don't throw errors, before they reach production.
 
-[arguslabs.in](https://arguslabs.in) · [trykami.app](https://trykami.app) · [X](https://x.com/VaraadDurgaay) · [LinkedIn](https://www.linkedin.com/in/varaddurge/) · [Email](mailto:nameerror91@gmail.com)
+[Portfolio](https://varad-portfolio-iota.vercel.app) · [arguslabs.in](https://arguslabs.in) · [trykami.app](https://trykami.app) · [X](https://x.com/VaraadDurgaay) · [LinkedIn](https://www.linkedin.com/in/varaddurge/) · [Email](mailto:nameerror91@gmail.com)
 
 ---
 
@@ -10,8 +10,8 @@ Founder of [ARGUS](https://arguslabs.in). I build reliability tooling for AI age
 
 **[ARGUS](https://github.com/ArgusLabs-ai/ARGUS)** — Founder · Mar 2026 – present
 Observability for multi-agent AI pipelines. Catches silent failures and points at the node that caused them, not the one that crashed. 16VC Founder Fellowship · open source on PyPI.
-- 10–15 active beta testers across fintech, cloud and enterprise AI
-- 65+ releases shipped; installs in minutes with no changes to existing code
+- 13k+ installs on PyPI
+- 80+ releases shipped; installs in minutes with no changes to existing code
 - 8+ structured interviews with enterprise engineering leads, shaping pricing
 
 **[Kami](https://trykami.app)** — Co-founder · 2026
